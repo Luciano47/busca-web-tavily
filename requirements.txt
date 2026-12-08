@@ -1,0 +1,4 @@
+httpx
+markdownify
+tavily-python
+langchain-core
